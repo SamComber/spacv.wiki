@@ -33,11 +33,11 @@ Spacv provides a sklearn-like interface for cross-validation exercises with corr
 
 ### Existing software
 
-* MLR
-* blockCV
-* sperrorest
-* CAST
-* Verde
+* [MLR](https://mlr.mlr-org.com/articles/tutorial/handling_of_spatial_data.html)
+* [blockCV](https://github.com/rvalavi/blockCV)
+* [sperrorest](https://cran.r-project.org/web/packages/sperrorest/index.html)
+* [CAST](https://cran.r-project.org/web/packages/CAST/vignettes/CAST-intro.html)
+* [Verde](https://github.com/fatiando/verde)
 
 ### Related literature
 
