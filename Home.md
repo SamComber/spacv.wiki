@@ -15,11 +15,17 @@ The intended uses of Spacv are
 Datasets with correlation structures are commonplace in spatial statistical applications. Values of nearby observations are more similar than distant observations, and this underlying dependence structure is problematic for model validation, selection and predictive error. Cross-validation procedures typically split the initial dataset into 
 
 
-* test 
-* test
-* test
+* h-blocking
+
+* Spatial Leave One Out (SLOO)
+
+* Rabinowicz' bias-corrected CV measure
+
+* Area of applicability for spatial prediction
 
 ## How Does Spacv Accomplish Its Goals?
+
+Spacv provides a sklearn-like interface for cross-validation exercises with correlated data. 
 
 * test 
 * test
