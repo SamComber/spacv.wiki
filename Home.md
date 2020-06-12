@@ -1,5 +1,6 @@
 ## What Is Spacv?
 
+Datasets with correlation structures are commonplace in spatial statistical applications. 
 
 
 ## What Is Spacv For?
