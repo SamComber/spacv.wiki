@@ -21,3 +21,7 @@ Datasets with correlation structures are commonplace in spatial statistical appl
 * test
 * test
 
+### Existing resources
+
+### Related literature
+
