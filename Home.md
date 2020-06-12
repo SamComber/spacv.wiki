@@ -4,14 +4,16 @@ Spacv is a spatial machine learning library for the cross-validation of techniqu
 
 ## What Is Spacv For?
 
-Datasets with correlation structures are commonplace in spatial statistical applications. Values of nearby observations are more similar than distant observations, and this underlying dependence structure is problematic for model validation, selection and predictive error. Cross-validation procedures typically split the initial dataset into 
-
+The intended uses of Spacv are 
 
 * test 
 * test
 * test
 
 ## What Problem Does Spacv Solve?
+
+Datasets with correlation structures are commonplace in spatial statistical applications. Values of nearby observations are more similar than distant observations, and this underlying dependence structure is problematic for model validation, selection and predictive error. Cross-validation procedures typically split the initial dataset into 
+
 
 * test 
 * test
