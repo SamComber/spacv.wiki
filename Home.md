@@ -1,6 +1,6 @@
 ## What Is Spacv?
 
-Spacv is a spatial machine learning library for the cross-validation of techniques that assess generalization performance to datasets with structural dependence. The library provides a one-stop shop for all spatial cross-validation and predictive needs, including consistent updates in line with cutting-edge innovations in this area. Ultimately, Spacv offloads technical considerations required to implement convincing spatial predictive methods from the user, releasing greater creative freedoms to researchers interested in problem cases that necessitate attention to the dimension of space.
+Spacv is a spatial machine learning library for the cross-validation of techniques that assess generalization performance to datasets with structural dependence. The library provides a one-stop shop for all spatial cross-validation and predictive needs, including consistent updates in line with cutting-edge innovations in the field. Ultimately, Spacv offloads technical considerations required to implement convincing spatial predictive methods from the user, releasing greater creative freedoms to researchers interested in problem cases that necessitate attention to the dimension of space.
 
 
 
