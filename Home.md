@@ -1,20 +1,19 @@
 ## What Is Spacv?
 
-Spacv is a spatial machine learning library for the cross-validation of techniques that assess generalization performance to datasets with structural dependence. The library provides
+Spacv is a spatial machine learning library for the cross-validation of techniques that assess generalization performance to datasets with structural dependence. The library provides a one-stop shop for all spatial cross-validation and predictive needs, including consistent updates in line with cutting-edge innovations in this area. Ultimately, Spacv offloads technical considerations required to implement convincing spatial predictive methods from the user, releasing greater creative freedoms to researchers interested in problem cases that necessitate attention to the dimension of space.
+
+
 
 ## What Is Spacv For?
 
-The intended uses of Spacv are 
+The intended uses of Spacv are for spatial prediction and the training of machine learning models on spatial data so that they take into account dependence structures in training and validation data. Users of this library will come from diverse scientific backgrounds, including ecology, spatial epidemiology, population geography and so, but be unified in an interest to research that shares a spatial dimension. 
 
-* test 
-* test
-* test
 
 ## What Problem Does Spacv Solve?
 
-Datasets with correlation structures are commonplace in spatial statistical applications. Values of nearby observations are more similar than distant observations, and this underlying dependence structure is problematic for model validation, selection and predictive error. Cross-validation procedures typically split the initial dataset into two subsets, a training set for estimating model parameters and a validation set for testing out-of-sample generality. 
+Datasets with correlation structures are commonplace in spatial statistical applications. Values of nearby observations are more similar than distant observations, and this underlying dependence structure is problematic for model validation, selection and predictive error. Cross-validation procedures typically split the initial dataset into two subsets, a training set for estimating model parameters and a validation set for testing out-of-sample generalisability.
 
-
+A critical prerequisite under the model being evaluated requires i.i.d data, and in the spatial context this assumption rarely holds. When data held-out for validation is drawn from nearby a training point, overly optimistic estimates of predictive error can be yielded owing to the independence of evaluation data being compromised from spatial autocorrelation. Spacv provides a one-stop shop of cross-validation approaches for allowing practitioners to achieve unbiased error and parameter estimates among their modelling exercises. The library provides an array of tools users can pick between for their tailored problem case, alongside several relevant (and recent) utilities in spatial prediction. Examples include:
 
 * h-blocking
 
@@ -26,19 +25,21 @@ Datasets with correlation structures are commonplace in spatial statistical appl
 
 ## How Does Spacv Accomplish Its Goals?
 
-Spacv provides a sklearn-like interface for cross-validation exercises with correlated data. 
+Spacv provides a sklearn-like interface for cross-validation exercises with correlated data, with the library's design aspiring for simplicity in implementation. Spacv is intended to offload the complexity of spatial prediction design decisions from the user, allowing them greater creative flexibility to hypothesise and answer interesting research questions rather than being impeded by technical considerations. Ultimately, Spacv hopes to provide usable functions that allow spatial analysts to experiment with cutting-edge spatial prediction methods without users having to program tools themselves. 
 
-* test 
-* test
-* test
 
 ### Existing software
+
+For completeness, and in respect to existing software, we mention several existing libraries that include elements of spatial cross-validation. These include: 
 
 * [MLR](https://mlr.mlr-org.com/articles/tutorial/handling_of_spatial_data.html)
 * [blockCV](https://github.com/rvalavi/blockCV)
 * [sperrorest](https://cran.r-project.org/web/packages/sperrorest/index.html)
 * [CAST](https://cran.r-project.org/web/packages/CAST/vignettes/CAST-intro.html)
 * [Verde](https://github.com/fatiando/verde)
+
+Spacv differentiates from existing software in a number of ways. Most fundamentally, it is the <i>only</i> Python library solely dedicated to spatial cross-validation and predictive methods. 
+
 
 ### Related literature
 
